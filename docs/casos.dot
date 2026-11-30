@@ -1,0 +1,27 @@
+digraph G { rankdir=LR; node [fontname="DejaVu Sans",fontsize=12]; U [shape=plaintext,label="Usuário da API"]; subgraph cluster_api { label="Baozi Store"; node [shape=ellipse];
+Cliente0 [label="Cadastrar Cliente"];
+Cliente1 [label="Listar Cliente"];
+Cliente2 [label="Consultar por ID Cliente"];
+Cliente3 [label="Excluir Cliente"];
+Produto0 [label="Cadastrar Produto"];
+Produto1 [label="Listar Produto"];
+Produto2 [label="Consultar por ID Produto"];
+Produto3 [label="Excluir Produto"];
+Pedido0 [label="Cadastrar Pedido"];
+Pedido1 [label="Listar Pedido"];
+Pedido2 [label="Consultar por ID Pedido"];
+Pedido3 [label="Excluir Pedido"];
+}
+U -> Cliente0 [arrowhead=none];
+U -> Cliente1 [arrowhead=none];
+U -> Cliente2 [arrowhead=none];
+U -> Cliente3 [arrowhead=none];
+U -> Produto0 [arrowhead=none];
+U -> Produto1 [arrowhead=none];
+U -> Produto2 [arrowhead=none];
+U -> Produto3 [arrowhead=none];
+U -> Pedido0 [arrowhead=none];
+U -> Pedido1 [arrowhead=none];
+U -> Pedido2 [arrowhead=none];
+U -> Pedido3 [arrowhead=none];
+}

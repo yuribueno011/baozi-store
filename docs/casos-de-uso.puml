@@ -1,0 +1,30 @@
+@startuml
+left to right direction
+actor "Usuário da API" as U
+rectangle "Baozi Store" {
+usecase "Cadastrar Cliente" as Cliente0
+usecase "Listar Cliente" as Cliente1
+usecase "Consultar por ID Cliente" as Cliente2
+usecase "Excluir Cliente" as Cliente3
+usecase "Cadastrar Produto" as Produto0
+usecase "Listar Produto" as Produto1
+usecase "Consultar por ID Produto" as Produto2
+usecase "Excluir Produto" as Produto3
+usecase "Cadastrar Pedido" as Pedido0
+usecase "Listar Pedido" as Pedido1
+usecase "Consultar por ID Pedido" as Pedido2
+usecase "Excluir Pedido" as Pedido3
+}
+U -- Cliente0
+U -- Cliente1
+U -- Cliente2
+U -- Cliente3
+U -- Produto0
+U -- Produto1
+U -- Produto2
+U -- Produto3
+U -- Pedido0
+U -- Pedido1
+U -- Pedido2
+U -- Pedido3
+@enduml
